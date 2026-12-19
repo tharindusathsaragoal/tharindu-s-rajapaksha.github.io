@@ -1,0 +1,41 @@
+# Tharindu Sathsara
+
+> Tharindu Sathsara (full name Tharindu Sathsara Rajapaksha) is Co-Founder and COO of Chakra Labs, an AI and Robotics company in Kurunegala, Sri Lanka. They lead the company's voice AI (Conversational AI) and AI teammate (Chakra AI) platforms, which work in Sinhala, Tamil and English.
+
+Official website: https://tharindusathsara.com/
+
+## Profile
+
+- Role: Co-Founder and COO, AI and ML engineer
+- Company: Chakra Labs (PVT) LTD, founded in 2024 with Dilanka Kasun (CEO). It grew out of FutureX, started in 2021.
+- Education: BSc (Hons) in Artificial Intelligence, University of Moratuwa
+- Based in: Sri Lanka
+
+## Platforms Tharindu leads
+
+- [Conversational AI](https://conversational-ai.chakralabsai.com/): Chakra Labs' own voice AI for Sinhala, Tamil and English, on phone lines, the web and apps. Started September 2025.
+- [Chakra AI](https://chakralabsai.com/platforms/chakra-ai): an AI teammate on WhatsApp that talks, calls, writes and remembers. Started August 2026.
+
+## Services built on Chakra Labs voice AI
+
+- [Govimithuru](https://chakralabsai.com/projects/govi-mithuru-voice-ai/): farming advice on hotline 616, with Dialog Axiata and the University of Ruhuna
+- [Sayuru AI](https://chakralabsai.com/projects/sayuru-voice-ai-fisheries/): fisheries helpline 828, with Dialog Axiata
+- [Travel Sri Lanka](https://chakralabsai.com/projects/travel-sri-lanka-voice-ai-hotline/): tourist hotline 011 778 8288, with Dialog Axiata and the Ruhunu Tourist Bureau
+
+Company results on live phone lines: more than 50,000 calls answered, more than 100,000 minutes of conversation, average caller rating 4.5 out of 5.
+
+## Writing (co-authored with the Chakra Labs team)
+
+- [One Engine, Many Hotlines](https://chakralabsai.com/blog/one-engine-many-hotlines/) (October 2026)
+- [A data collection standard for Sinhala agricultural speech](https://chakralabsai.com/research/sinhala-farmer-speech-data-standard/) (September 2026)
+- [Building a Sinhala voice pipeline for phone calls](https://chakralabsai.com/research/sinhala-voice-pipeline-for-phone-calls/) (September 2026)
+- [Training a Sinhala text-to-speech voice](https://chakralabsai.com/research/sinhala-text-to-speech-voice/) (September 2026)
+- [Training a Sinhala speech-to-text model](https://chakralabsai.com/research/sinhala-speech-to-text-training/) (September 2026)
+
+## Contact
+
+- Email: info@chakralabsai.com
+- Phone and WhatsApp: +94 72 063 5341
+- LinkedIn: https://www.linkedin.com/in/tharindusathsara/
+- GitHub: https://github.com/tharindu-s-rajapaksha
+- Company: https://chakralabsai.com/
