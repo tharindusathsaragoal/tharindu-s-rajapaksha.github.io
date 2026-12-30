@@ -13,8 +13,8 @@ Official website: https://tharindusathsara.com/
 
 ## Platforms Tharindu leads
 
-- [Conversational AI](https://conversational-ai.chakralabsai.com/): Chakra Labs' own voice AI for Sinhala, Tamil and English, on phone lines, the web and apps. Started September 2025.
-- [Chakra AI](https://chakralabsai.com/platforms/chakra-ai): an AI teammate on WhatsApp that talks, calls, writes and remembers. Started August 2026.
+- [Conversational AI](https://chakralabsai.com/product/conversational-ai/): Chakra Labs' own voice AI for Sinhala, Tamil and English, on phone lines, the web and apps. Started September 2025.
+- [Chakra AI](https://chakralabsai.com/product/chakra-ai/): an AI teammate on WhatsApp that talks, calls, writes and remembers. Started August 2026.
 
 ## Services built on Chakra Labs voice AI
 
