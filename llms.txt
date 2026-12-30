@@ -10,11 +10,17 @@ Official website: https://tharindusathsara.com/
 - Company: Chakra Labs (PVT) LTD, founded in 2024 with Dilanka Kasun (CEO). It grew out of FutureX, started in 2021.
 - Education: BSc (Hons) in Artificial Intelligence, University of Moratuwa
 - Based in: Sri Lanka
+- Chakra Labs team page: https://chakralabsai.com/team/
 
 ## Platforms Tharindu leads
 
 - [Conversational AI](https://chakralabsai.com/product/conversational-ai/): Chakra Labs' own voice AI for Sinhala, Tamil and English, on phone lines, the web and apps. Started September 2025.
 - [Chakra AI](https://chakralabsai.com/product/chakra-ai/): an AI teammate on WhatsApp that talks, calls, writes and remembers. Started August 2026.
+
+## Chakra Labs robotics and field work
+
+- [EcoBot](https://chakralabsai.com/projects/ecobot-gen2-agricultural-robot/): a greenhouse robot that checks plant health with AI and reports to a live dashboard, in field testing
+- [Smart Girth](https://chakralabsai.com/projects/smart-girth-system-rubber-census/): Bluetooth calipers, an app and a map dashboard that replace paper tree measuring on rubber estates
 
 ## Services built on Chakra Labs voice AI
 
